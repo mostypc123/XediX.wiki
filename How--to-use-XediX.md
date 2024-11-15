@@ -1,5 +1,6 @@
 ### How to use XediX
 _For not using outdated info, this was writenn throught the beatiful day of 15.11.24_
+
 To start using XediX, download it with the installer.
 
 When you will download it, you will see this:
