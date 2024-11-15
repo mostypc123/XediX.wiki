@@ -1,1 +1,2 @@
-### its recommended to use the webpage. yeah som this is useless
+### Welcome to the XediX Docs
+Here, you can find tutorials for XediX.
