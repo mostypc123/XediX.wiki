@@ -4,4 +4,8 @@ For first, you will need to open the source code in a text editor that can run c
 ### How to add something to the menubar?
 Open the `extension_menubar.py` file. In the `main()`function, write the code to add something to the menubar. **You don't need to import the libraries separately in that file.**
 
-### Rest of docs coming soon
+### How to add code straight to the `TextEditor` class?
+Open the `extension_mainclass.py` file. In the `main()`function, write the code to add something to the main class. **You don't need to import the libraries separately in that file.**
+
+### How to add code straight to the `main` function?
+Open the `extension_mainfn.py` file. In the `main()`function, write the code to add something to the main function. **You don't need to import the libraries separately in that file.**
