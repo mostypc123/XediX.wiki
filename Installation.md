@@ -1,4 +1,4 @@
-# Installation
+# Windows 11
 
 To install XediX on Windows 11, follow these steps:
 
