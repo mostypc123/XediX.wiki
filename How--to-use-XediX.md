@@ -1,6 +1,8 @@
 # Installation
 ## Windows 11
 
+**If there is not a setup file provided, there is probably a portable version instead.**
+
 To install XediX on Windows 11, follow these steps:
 
 ### 1. Download the Latest Version
