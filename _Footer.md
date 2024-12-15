@@ -1,1 +1,1 @@
-For feedback, contact as at Issues.
+For feedback, contact as at Discussions.
