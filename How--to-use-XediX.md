@@ -1,4 +1,10 @@
 # Installation
+## Windows, v4.1.alpha.5+
+Basically the same as alpha.5, but there is not a file put in there by mistake :).
+
+## Windows, v4.1.alpha.5
+This release contains a zipfile with all the files, but do NOT use the xedixSetup.exe file. Use the main.exe file instead.
+
 ## Windows 11
 
 **If there is not a setup file provided, there is probably a portable version instead.**
