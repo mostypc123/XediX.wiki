@@ -10,7 +10,7 @@ user/repo:seconds_between reload
 `repo` - The name of the repo<br>
 `seconds_between reload` - How much seconds between fetching repo data again<br>
 
-**Please set `seconds_between reload` to at least 600, or you will reach the API usage limits.**<br>
+**Please set `seconds_between reload` to at least 600, or you will probably reach the API usage limits.**<br>
 **You can set as many repos as you want.**
 
 If you want to use your Github API Token, _you might reach API rate limits_, run:
