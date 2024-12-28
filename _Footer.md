@@ -1,1 +1,1 @@
-For feedback, contact as at Discussions.
+For feedback, contact us at Discussions.
