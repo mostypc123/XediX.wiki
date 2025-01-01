@@ -13,6 +13,3 @@ For the native UI guys. This theme will be improved for readable text :).
 
 ### Night
 ![image](https://github.com/user-attachments/assets/f2099e94-8d2a-434f-9867-0d4c1b22129d)
-
-## Pywinstyles theming
-To set the style of the window, XediX uses Pywinstyles. You can set the theme to any of the themes [here](https://github.com/Akascape/py-window-styles?tab=readme-ov-file#apply-window-stylesthemes). The default theme is win7.
