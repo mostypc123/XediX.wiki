@@ -20,7 +20,7 @@ setx GITHUB_TOKEN "your_token"
 ```
 ```bash
 # Linux / Unix / macOS
-export VARIABLE_NAME=value
+export GITHUB_TOKEN=value
 source ~/.bashrc
 ```
 
