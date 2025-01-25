@@ -1,1 +1,1 @@
-For feedback, contact us at Discussions.
+For feedback, contact us at Discussions. **use /docs instead, these docs may be outdated**
